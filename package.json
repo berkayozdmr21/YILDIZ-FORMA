@@ -1,0 +1,21 @@
+{
+  "name": "yildiz-forma",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Yıldız Forma - 3D futbolcu kariyeri oyunu",
+  "scripts": {
+    "start": "node tools/serve.js",
+    "test": "node tests/verify.js",
+    "apk": "cap sync android && cd android && gradlew.bat assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/ios": "^9.2.0",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0"
+  }
+}

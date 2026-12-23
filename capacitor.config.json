@@ -1,0 +1,12 @@
+{
+  "appId": "com.berkayozdemir.yildizforma",
+  "appName": "Yıldız Forma",
+  "webDir": "www",
+  "backgroundColor": "#0b1220",
+  "plugins": {
+    "SystemBars": {
+      "hidden": true,
+      "style": "DARK"
+    }
+  }
+}

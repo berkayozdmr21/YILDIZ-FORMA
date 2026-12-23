@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1220">
+  <title>Yıldız Forma</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="gl"></canvas>
+  <div id="ui"></div>
+  <div id="hud" hidden>
+    <div id="score"></div>
+    <div id="hint"></div>
+    <div id="banner"></div>
+    <div id="stick" aria-label="Hareket"><div id="knob"></div></div>
+    <div id="actions">
+      <button id="btnSkill">ÇALIM</button>
+      <button id="btnPass">PAS</button>
+      <button id="btnKick">ŞUT</button>
+    </div>
+    <div id="staminaBar"><i></i></div>
+    <button id="btnSkip" hidden>Geç ▸</button>
+  </div>
+  <div id="modal" hidden></div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
